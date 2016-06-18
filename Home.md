@@ -5,3 +5,4 @@ https://www.kickstarter.com/projects/1983254852/emdo-can-do-your-energy-manager-
 
 Blog article in German
 http://www.solar-komplett.ch/EMDO_getting_started
+http://www.solar-komplett.ch/EMDO_editor
