@@ -7,4 +7,6 @@ Blog article in German
 * [Getting started with EMDO](http://www.solar-komplett.ch/EMDO_getting_started)
 * [Basic Editor](http://www.solar-komplett.ch/EMDO_editor)
 * [Basic Programming Part 1](http://www.solar-komplett.ch/EMDO_programming_part_1)
+* [Basic Programming Part 2](http://www.solar-komplett.ch/EMDO_programming_part_2)
+
 
