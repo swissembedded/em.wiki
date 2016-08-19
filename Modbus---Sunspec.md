@@ -10,6 +10,7 @@ Supported Devices:
 * [Phoenix EV](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_ev_car_charger) (electrical vehicle) charger, all chargers from manufacturer Wallb-e
 * [Eastron SDM630](https://github.com/swissembedded/em/tree/master/basicapps/eastron_sdm630_energy_meter) Energy meter
 * [Silicon craft SC2004MBS-B](https://github.com/swissembedded/em/tree/master/basicapps/display_modbus) modbus slave display
+* Sunspec compatible inverters
 * others
 
 Customizing:
