@@ -1,4 +1,4 @@
-The EMDO 
+The EMDO supports RTU and TCP modbus (master) over RS485 and ethernet.
 
 Commands:
 * RS485 and Socket based commands (lowlevel commands)
