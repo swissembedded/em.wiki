@@ -1,4 +1,4 @@
-With the Enocean addon board for the EMDO, we get full Enocean stack in two basic commands.  An example library is available that simplifies Enocean Radio usage.
+Philips HUE allows a wide range of applications from building illumination to state signaling.  An example library is available that simplifies Philips HUE usage.
 
 Commands:
 * Socket (lowlevel commands)
@@ -11,3 +11,6 @@ Supported Devices:
 Customizing:
 Use this code as starting point.
 [Philips HUE Library](https://github.com/swissembedded/em/tree/master/basicapps/philips_hue)
+
+Video:
+[Example Video](https://www.youtube.com/watch?v=QLmdu0YhZdA)
