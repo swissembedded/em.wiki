@@ -14,5 +14,5 @@ Supported Devices:
 Customizing:
 Use Lora example code as starting point.
 [EMDO Lora example code](https://github.com/swissembedded/em/tree/master/basicapps/lora_rn2483)
-Video:
+<br>Video:
 [LoRaWAN](https://www.youtube.com/watch?v=ep0TCLacFxg)
