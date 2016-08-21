@@ -10,6 +10,7 @@ Supported Devices:
 * [Phoenix EV](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_ev_car_charger) (electrical vehicle) charger, all chargers from manufacturer Wallb-e
 * [Eastron SDM630](https://github.com/swissembedded/em/tree/master/basicapps/eastron_sdm630_energy_meter) Energy meter
 * [B-Control EM-100, EM210, EM-300](https://github.com/swissembedded/em/tree/master/basicapps/b-controlem100_em210_em300) Energy meter
+* [Wattnode WNC-3Y-208-MB, WNC-3Y-400-MB, WNC-3Y-480-MB, WNC-3Y-600-MB, WNC-3D-240-MB, WNC-3D-400-MB, WNC-3D-480-MB](https://github.com/swissembedded/em/tree/master/basicapps/Wattnode) Energy meter
 * [Phoenix Energy Meter EEM-MA200/250](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_eem-ma2x0) 
 * [Silicon craft SC2004MBS-B](https://github.com/swissembedded/em/tree/master/basicapps/display_modbus) modbus slave display
 * [Sunspec](https://github.com/swissembedded/em/tree/master/basicapps/sunspec) compatible photovoltaic inverters (Solaredge, SMA, Fronius)
