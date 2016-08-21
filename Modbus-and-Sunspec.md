@@ -1,4 +1,6 @@
-The EMDO supports RTU and TCP modbus (master) over RS485 and ethernet.
+The EMDO supports RTU and TCP modbus (master) over RS485 and ethernet. 
+Modbus is the defacto industrial serial standard since 1979 and widely used, also by manufacturer of renewable energy equipment. Each slave has a set of registers that can be accessed from the master (e.g. total energy counter, switch io on / off). When you use RS485, a common pitfall is the bus termination (only use twisted pair cables) and correct slave address and baudrate setting.<br>
+[Modbus specification](http://www.modbus.org/specs.php)
 
 Commands:
 * RS485 and Socket based commands (lowlevel commands)
