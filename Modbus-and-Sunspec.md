@@ -8,8 +8,9 @@ Commands:
 Supported Devices:
 * [EGO Smart Heater](https://github.com/swissembedded/em/tree/master/basicapps/egosmartheater)
 * [Phoenix EV](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_ev_car_charger) (electrical vehicle) charger, all chargers from manufacturer Wallb-e
-* [Phoenix Energy Meter EEM-MA200/250](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_eem-ma2x0) 
 * [Eastron SDM630](https://github.com/swissembedded/em/tree/master/basicapps/eastron_sdm630_energy_meter) Energy meter
+* [B-Control EM-100, EM210, EM-300](https://github.com/swissembedded/em/tree/master/basicapps/b-controlem100_em210_em300) Energy meter
+* [Phoenix Energy Meter EEM-MA200/250](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_eem-ma2x0) 
 * [Silicon craft SC2004MBS-B](https://github.com/swissembedded/em/tree/master/basicapps/display_modbus) modbus slave display
 * Sunspec compatible photovoltaic inverters
 * others
