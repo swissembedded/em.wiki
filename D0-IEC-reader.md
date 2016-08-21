@@ -22,10 +22,11 @@ C.7.0(0004)<br>
 82.8.2(0000)<br>
 0.2.0(M26)<br>
 C.5.0(0421)<br>
-The fields 1.8.0 (energy import) and 2.8.0 (energy export) contain the relevant information in the round brackets.<br>
+The fields 1.8.0 (energy import) and 2.8.0 (energy export) contain the relevant information in the round brackets. Some manufacturer use different codes for the energy import and export, or run the IEC interface in another mode (example uses mode C). This can be configured. <br>
 The EMDO has three BASIC commands which enables to communicate with the energy meter without the IEC protocol overhead.<br>
 Commands:
 * D0Start, D0End, D0ReadLn$
 
 Customizing:
-[Example code](https://github.com/swissembedded/em/tree/master/basicapps/d0_reader_iec62056-21)
+[Example code for Landis & Gyr](https://github.com/swissembedded/em/tree/master/basicapps/d0_reader_iec62056-21)
+[Example code 2 for Easymeter](https://github.com/swissembedded/em/tree/master/basicapps/d0_easymeter)
