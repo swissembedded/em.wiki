@@ -12,7 +12,7 @@ Supported Devices:
 * [B-Control EM-100, EM210, EM-300](https://github.com/swissembedded/em/tree/master/basicapps/b-controlem100_em210_em300) Energy meter
 * [Phoenix Energy Meter EEM-MA200/250](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_eem-ma2x0) 
 * [Silicon craft SC2004MBS-B](https://github.com/swissembedded/em/tree/master/basicapps/display_modbus) modbus slave display
-* [Sunspec](https://github.com/swissembedded/em/tree/master/basicapps/sunspec) compatible photovoltaic inverters
+* [Sunspec](https://github.com/swissembedded/em/tree/master/basicapps/sunspec) compatible photovoltaic inverters (Solaredge, SMA, Fronius)
 * others
 
 Customizing:
