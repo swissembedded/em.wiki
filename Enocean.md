@@ -8,6 +8,7 @@ Commands:
 Supported Devices:
 * Eltako
 * Omnio
+* Pressac
 * others
 
 Customizing:
