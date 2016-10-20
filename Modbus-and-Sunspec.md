@@ -18,9 +18,11 @@ Supported Devices:
 * [Phoenix Energy Meter EEM-MA250 (modbus) /EEM-MA200 (digital io, no modbus)](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_eem-ma2x0) 
 * [Elsner Weather Station P03 / 3](https://github.com/swissembedded/em/tree/master/basicapps/elsner_p033)
 * [Silicon craft SC2004MBS-B](https://github.com/swissembedded/em/tree/master/basicapps/display_modbus) modbus slave display
-* [Sunspec](https://github.com/swissembedded/em/tree/master/basicapps/sunspec) compatible photovoltaic inverters (Solaredge, SMA, Fronius)
+* [Sunspec](https://github.com/swissembedded/em/tree/master/basicapps/sunspeclib) compatible photovoltaic inverters (Solaredge, SMA, Fronius)
 * others
 
 Customizing:
-Use Modbus library as starting point.
+Use Modbus library as starting point:
 [EMDO Modbus Library](https://github.com/swissembedded/em/tree/master/basicapps/modbuslib)
+Use Sunspec library as starting point (automatically loads modbus lib):
+[EMDO Modbus Library](https://github.com/swissembedded/em/tree/master/basicapps/sunspeclib)
