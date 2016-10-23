@@ -11,7 +11,7 @@ Supported Devices:
 * [Stiebel Eltron ISG Modbus](https://github.com/swissembedded/em/tree/master/basicapps/stiebeleltron_isg_modbus) Wärmepumpe (Heat Pump)
 * [EGO Smart Heater](https://github.com/swissembedded/em/tree/master/basicapps/egosmartheater)
 * [Phoenix EV](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_ev_car_charger) (electrical vehicle) charger, all chargers from manufacturer Wallb-e
-* [Eastron SDM630](https://github.com/swissembedded/em/tree/master/basicapps/eastron_sdm630_energy_meter) Energy meter
+* [Eastron SDM630](https://github.com/swissembedded/em/tree/master/basicapps/eastronlib) Energy meter
 * [B-Control EM-100, EM210, EM-300](https://github.com/swissembedded/em/tree/master/basicapps/b-controlem100_em210_em300) Energy meter
 * [Solarlog 200,300,500,1000,1200,2000](https://github.com/swissembedded/em/tree/master/basicapps/solarlog_modbus) solar logger
 * [Wattnode WNC-3Y-208-MB, WNC-3Y-400-MB, WNC-3Y-480-MB, WNC-3Y-600-MB, WNC-3D-240-MB, WNC-3D-400-MB, WNC-3D-480-MB](https://github.com/swissembedded/em/tree/master/basicapps/Wattnode) Energy meter
