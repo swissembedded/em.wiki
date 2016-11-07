@@ -16,7 +16,7 @@ Supported Devices:
 * [Solarlog 200,300,500,1000,1200,2000](https://github.com/swissembedded/em/tree/master/basicapps/solarlog_modbus) solar logger
 * [Wattnode WNC-3Y-208-MB, WNC-3Y-400-MB, WNC-3Y-480-MB, WNC-3Y-600-MB, WNC-3D-240-MB, WNC-3D-400-MB, WNC-3D-480-MB](https://github.com/swissembedded/em/tree/master/basicapps/Wattnode) Energy meter
 * [Phoenix Energy Meter EEM-MA250 (modbus) /EEM-MA200 (digital io, no modbus)](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_eem-ma2x0) 
-* [Elsner Weather Station P03 / 3](https://github.com/swissembedded/em/tree/master/basicapps/elsner_p033)
+* [Elsner Weather Station P03 / 3](https://github.com/swissembedded/em/tree/master/basicapps/elsnerp03lib)
 * [Silicon craft SC2004MBS-B](https://github.com/swissembedded/em/tree/master/basicapps/display_modbus) modbus slave display
 * [Sunspec](https://github.com/swissembedded/em/tree/master/basicapps/sunspeclib) compatible photovoltaic inverters (Solaredge, SMA, Fronius)
 * others
