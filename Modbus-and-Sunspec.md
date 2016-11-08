@@ -11,7 +11,7 @@ Supported Devices:
 * [Stiebel Eltron ISG Modbus](https://github.com/swissembedded/em/tree/master/basicapps/stiebeleltron_isg_modbus) Wärmepumpe (Heat Pump)
 * [EGO Smart Heater](https://github.com/swissembedded/em/tree/master/basicapps/egosmartheater)
 * [Phoenix EV](https://github.com/swissembedded/em/tree/master/basicapps/phoenix_ev_car_charger) (electrical vehicle) charger, all chargers from manufacturer Wallb-e
-* [Phoenix Solarcheck] (https://github.com/swissembedded/em/tree/master/basicapps/phoenixsolarchecklib) Multi string photovoltaic plant monitoring
+* [Phoenix Solarcheck] (https://github.com/swissembedded/em/tree/master/basicapps/phoenixsolarchecklib) Multi string photovoltaic plant monitoring SCK-C-MODBUS 2901674, SCK-M-I-8S-20A 2903241, SCK-M-I-4S-20A 2903242, SCK-M-U-1500V 2903591  
 * [Eastron SDM630](https://github.com/swissembedded/em/tree/master/basicapps/eastronlib) Energy meter
 * [B-Control EM-100, EM210, EM-300](https://github.com/swissembedded/em/tree/master/basicapps/b-controlem100_em210_em300) Energy meter
 * [Solarlog 200,300,500,1000,1200,2000](https://github.com/swissembedded/em/tree/master/basicapps/solarlog_modbus) solar logger
