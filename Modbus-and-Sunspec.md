@@ -4,7 +4,7 @@ Modbus is the defacto industrial serial standard since 1979 and widely used, als
 
 Commands:
 * RS485 and Socket based commands (lowlevel commands)
-* mbFuncRead, mbFuncWrite
+* mbFunc
 
 
 Supported Devices:
